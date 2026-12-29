@@ -61,3 +61,4 @@ if (remaining > 0) {
 }
 console.log('pool likes stay in place until the results are out');
 console.log('wednesday edition: hourly slots, one pool post each');
+console.log('first post entered this morning, three hourly slots to go');
