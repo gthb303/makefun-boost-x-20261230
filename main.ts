@@ -62,3 +62,16 @@ if (remaining > 0) {
 console.log('pool likes stay in place until the results are out');
 console.log('wednesday edition: hourly slots, one pool post each');
 console.log('first post entered this morning, three hourly slots to go');
+// Field notes from the first slot: the opening quote answered the
+// Rego bounty post, because a policy language written as plain
+// JavaScript is the kind of idea that either disappears quietly
+// or becomes infrastructure everyone relies on. The pool post was
+// liked before the quote went up, the play code was re-read right
+// before posting and had not rotated, and a duplicate search for
+// that code from this account came back empty. Yesterday's dollar
+// was claimed before any of this started, so the morning began
+// with the money side already settled. Three more pool posts are
+// queued for the next three hours, each with its own draft, and
+// each code will be checked again in case the set rotates while
+// the morning runs. Nothing here needs to be clever; it needs to
+// be steady, on time, and honest about what was actually posted.
